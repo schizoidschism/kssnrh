@@ -1,0 +1,1357 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Kawaii Super Sugoi Neko Romance High</title>
+
+
+    <style>
+
+.highlight {
+    color: #c06ba7;
+    font-weight: bold;
+}
+
+.large {
+    color: #c06ba7;
+    font-size: 20px;
+}
+
+        /* ==================================================
+           GENERAL
+           ================================================== */
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+
+            margin: 0;
+
+            font-family:
+                'Times New Roman', Times, serif
+                Arial,
+                Helvetica,
+                sans-serif;
+
+            color: #835779;
+
+
+            /* ==============================================
+               BACKGROUND For BUTTPLUG LOVERS
+               ============================================== */
+
+    background-image: url('images/checkerpinkbackground.jpg');
+    
+    background-repeat: repeat;
+    
+    background-size: fixed; 
+    
+    animation: scrollDiagonal 35s linear infinite;
+  }
+
+  @keyframes scrollDiagonal {
+    0% {
+      background-position: 0 1000px;
+    }
+    100% {
+      background-position: 1000px 0;
+    }
+        }
+
+
+
+        /* ==================================================
+           MAIN FORUM BOX
+           ================================================== */
+
+        .forum {
+
+            width: 90%;
+
+            max-width: 1000px;
+
+            margin: 40px auto;
+
+            background: white;
+
+            border:
+                3px solid
+                #fbb4ef;
+
+            border-radius: 12px;
+
+            box-shadow:
+                0 5px 25px
+                rgba(100, 50, 90, 0.15);
+
+            overflow: hidden;
+
+        }
+
+
+
+        /* ==================================================
+           HEADER
+           ================================================== */
+
+        header {
+
+            background: linear-gradient(#fbb4ef, #ffe8fc);
+
+            padding: 20px;
+
+            text-align: center;
+
+            border-bottom: 7px solid #ffd9f9;
+
+        }
+
+        header h1 {
+
+            margin: 0;
+
+            color: white;
+
+            font-size: 40px;
+
+            font-weight: bold;
+
+        }
+
+        header p {
+
+            margin: 5px 0 0;
+
+            color: white;
+
+            font-style: italic;
+
+        }
+
+
+
+        /* ==================================================
+           NAVIGATION
+           ================================================== */
+
+        nav {
+
+            display: flex;
+
+            background: white;
+
+            border-bottom:
+                2px solid
+                #ffd8f9;
+
+        }
+
+        nav button {
+
+            flex: 1;
+
+            padding: 14px;
+
+            border: none;
+
+            border-right:
+                1px solid
+                #ffd8f9;
+
+            background: white;
+
+            color: #db94c8;
+
+            font-weight: bold;
+
+            cursor: pointer;
+
+        }
+
+        nav button:last-child {
+
+            border-right: none;
+
+        }
+
+        nav button:hover {
+
+            background: #ffedfd;
+
+        }
+  
+
+
+        
+        /* ==================================================
+           LOGIN / SIGNUP AREA
+           ================================================== */
+
+        .account-area {
+
+            text-align: right;
+
+            padding: 10px 20px;
+
+            background: #ffffff;
+
+            border-bottom:
+                2px solid
+                #ffd8f9;
+
+        }
+
+        .account-area button {
+
+            border: none;
+
+            background: transparent;
+
+            color: #db94c8;
+
+            font-weight: bold;
+
+            cursor: pointer;
+
+            margin-left: 10px;
+
+        }
+
+        .account-area button:hover {
+
+            text-decoration: underline;
+
+        }
+
+
+
+
+        /* ==================================================
+           CONTENT
+           ================================================== */
+
+        .content {
+
+            padding: 25px;
+
+            min-height: 500px;
+
+        }
+
+    
+
+        .page {
+
+            display: none;
+
+        }
+
+        .page.active {
+
+            display: block;
+
+        }
+
+
+
+        /* ==================================================
+           POSTS
+           ================================================== */
+
+        .post {
+
+            border:
+                2px solid
+                #FFCAF1;
+
+            border-radius: 8px;
+
+            margin-bottom: 15px;
+
+            overflow: hidden;
+
+            cursor: pointer;
+
+        }
+
+        .post:hover {
+
+            background: #ffedfd;
+
+        }
+
+        .post-header {
+
+            background: #FFCAF1;
+
+            color: white;
+
+            padding: 12px;
+
+            font-weight: bold;
+
+        }
+
+        .post-body {
+
+            padding: 15px;
+
+        }
+
+        .post-body p {
+
+            margin: 6px 0;
+
+        }
+
+
+
+        /* ==================================================
+           USERNAMES
+           ================================================== */
+
+        .username {
+
+            color: #c06ba7;
+
+            font-weight: bold;
+
+            cursor: pointer;
+
+        }
+
+        .username:hover {
+
+            text-decoration: underline;
+
+        }
+
+
+
+        /* ==================================================
+           FULL POST VIEW O-O
+           ================================================== */
+
+        .full-post {
+
+            border:
+                2px solid
+                #FFCAF1;
+
+            border-radius: 8px;
+
+            overflow: hidden;
+
+        }
+
+        .full-post .title {
+
+            background: linear-gradient(#FFCAF1, #FFCAF1);
+
+            color: white;
+
+            padding: 15px;
+
+            font-size: 22px;
+
+            font-weight: bold;
+
+        }
+
+        .full-post .text {
+
+            padding: 20px;
+
+            line-height: 1.6;
+
+        }
+
+
+
+        /* ==================================================
+           PROFILES
+           ================================================== */
+
+        .profile {
+
+            border:
+                2px solid
+                #FFCAF1;
+
+            border-radius: 8px;
+
+            padding: 20px;
+
+        }
+
+        .profile h2 {
+
+            color: #c06ba7;
+
+        }
+
+
+
+        /* ==================================================
+           LOGIN &  SIGNUP
+           ================================================== */
+
+        .login-box {
+
+            max-width: 400px;
+
+            margin: 20px auto;
+
+            padding: 25px;
+
+            border:
+                2px solid
+                #FFCAF1;
+
+            border-radius: 8px;
+
+        }
+
+        .login-box label {
+
+            display: block;
+
+            margin-top: 12px;
+
+            margin-bottom: 5px;
+
+            color: #b878a8;
+
+            font-weight: bold;
+
+        }
+
+        .login-box input {
+
+            width: 100%;
+
+            padding: 10px;
+
+            border:
+                1px solid
+                #FFCAF1;
+
+            border-radius: 5px;
+
+            outline: none;
+
+        }
+
+        .login-box input:focus {
+
+            border:
+                2px solid
+                #e9a6d3;
+
+        }
+
+        .login-box button {
+
+            margin-top: 15px;
+
+            padding: 10px 20px;
+
+            border: none;
+
+            border-radius: 6px;
+
+            background: #FFCAF1;
+
+            color: white;
+
+            font-weight: bold;
+
+            cursor: pointer;
+
+        }
+
+        .error-message {
+
+            color: #c06ba7;
+
+            margin-top: 15px;
+
+            font-size: 14px;
+
+        }
+
+
+
+        /* ==================================================
+           BACK BUTTON
+           ================================================== */
+
+        .back-button {
+
+            margin-top: 20px;
+
+            padding: 10px 15px;
+
+            border: none;
+
+            border-radius: 6px;
+
+            background: #FFCAF1;
+
+            color: white;
+
+            cursor: pointer;
+
+        }
+
+
+
+        /* ==================================================
+           FOOTER STINKY 1
+           ================================================== */
+
+        footer {
+
+            text-align: center;
+
+            padding: 15px;
+
+            border-top:
+                2px solid
+                #FFCAF1;
+
+            color: #c99abb;
+
+            font-size: 12px;
+
+        }
+
+
+
+        /* ==================================================
+           MOBILE
+           ================================================== */
+
+        @media (max-width: 600px) {
+
+            .forum {
+
+                width: 96%;
+
+                margin: 15px auto;
+
+            }
+
+            nav {
+
+                flex-direction: column;
+
+            }
+
+            nav button {
+
+                border-right: none;
+
+                border-bottom:
+                    1px solid
+                    #FFCAF1;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+
+<body>
+
+
+<div class="forum">
+
+
+
+    <!-- ==================================================
+         HEADER
+         ================================================== -->
+
+    <header>
+
+        <h1>♡ Kawaii Super Sugoi Neko Romance High ♡</h1>
+
+        <p>
+            The official website for <strong>Kawaii Super Sugoi Neko Romance High</strong>!!
+        </p>
+
+    </header>
+
+
+
+    <!-- ==================================================
+         LOGIN / SIGNUP
+         ================================================== -->
+
+    <div class="account-area">
+
+        <button onclick="showPage('login')">
+            Login
+        </button>
+
+        <button onclick="showPage('signup')">
+            Sign Up
+        </button>
+
+    </div>
+
+
+
+    <!-- ==================================================
+         NAVI
+         ================================================== -->
+
+    <nav>
+
+        <button onclick="showPage('home')">
+            Home
+        </button>
+
+        <button onclick="showPage('discussion')">
+            Discussion Boards
+        </button>
+
+        <button onclick="showPage('updates')">
+            Updates / Bug Fixes
+        </button>
+
+        <button onclick="showPage('faq')">
+            FAQ
+        </button>
+
+    </nav>
+
+
+
+    <!-- ==================================================
+         CONTENT ASS HAIR
+         ================================================== -->
+
+    <div class="content">
+
+
+
+        <!-- ==================================================
+             HOME
+             ================================================== -->
+
+        <section id="home" class="page active">
+
+            <h2>Welcome1!!</h2>
+
+            <p>
+                Welcome to the official forum for Kawaii Super Sugoi Neko Romance High!! This is a place to discuss the game, check for updates, and connect with other players. Go to #discussion-board to report bugs, ask questions and suggest features! I regularly try to sread all of your posts and respond every now and then! :) <3
+            </p>
+
+            <p>
+                Please remember to be respectful to other players. Any harassment, bullying, or hate speech will not be tolerated and may result in an instant IP ban. Contact me (the dev!) to report any misbehaving users. I will try to respond as quickly as possible!
+
+            </p>
+
+            <p><span class="highlight">     
+                Login or register to comment, post and participate in discussions!
+            </p></span>      
+
+            <h2>Recent Discussions:</h2>
+
+
+            <div class="post"
+                 onclick="openPost('audioglitch')">
+
+                <div class="post-header">
+
+                    Fix the audio glitch plzzz!!!
+
+                </div>
+
+                <div class="post-body">
+
+                    Posted by
+                    <span class="username">
+                        strawberrymilk
+                    </span>
+
+                    <p>
+                        @nekodev, the audio glitch is back again!!! Plslslslsslzlzzzz fix this it always happens after finishing one route and someti...
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="post"
+                 onclick="openPost('fourthroute')">
+
+                <div class="post-header">
+
+                    Do you guys think he'll be adding back the fourth route?
+
+                </div>
+
+                <div class="post-body">
+
+                    Posted by
+                    <span class="username">
+                        owogawogato
+                    </span>
+
+                    <p>
+                        Idk.. He was really cute (design-wise) and the original concept for his personality was so interesting.. nekodev said he wa...
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==================================================
+             DISCUSSION BOARDS
+             ================================================== -->
+
+        <section id="discussion" class="page">
+
+            <h2>Discussion Boards</h2>
+
+            <p>
+                Browse community discussions; interact with fellow fans, report bugs, give me suggestions and share your thoughts about the game!
+            </p>
+
+
+            <div class="post"
+                 onclick="openPost('audioglitch')">
+
+                <div class="post-header">
+
+                    Fix the audio glitch plzzz!!!
+
+                </div>
+
+                <div class="post-body">
+
+                    <span class="username">
+                        strawberrymilk
+                    </span>
+
+                    · October 14, 2026
+
+                </div>
+
+            </div>
+
+
+            <div class="post"
+                 onclick="openPost('fourthroute')">
+
+                <div class="post-header">
+
+                    Do you guys think he'll be adding back the fourth route?
+
+                </div>
+
+                <div class="post-body">
+
+                    <span class="username">
+                        owogawogato
+                    </span>
+
+                    · October 12, 2026
+
+                </div>
+
+            </div>
+
+
+            <div class="post"
+                 onclick="openPost('coolglitch')">
+
+                <div class="post-header">
+
+                    HAHAHAHAHA COOL GLITCH I FOUND
+
+                </div>
+
+                <div class="post-body">
+
+                    <span class="username">
+                        ivantill4ever
+                    </span>
+
+                    · October 11, 2026
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==================================================
+             UPDATES
+             ================================================== -->
+
+        <section id="updates" class="page">
+
+            <h2>Updates / Bug Fixes</h2>
+
+            <p>
+                Official announcements from the developer (me!)
+            </p>
+
+            <div class="post"
+                 onclick="openPost('bugfixeslist')">
+
+                <div class="post-header">
+
+                    <p><span class="highlight"><span class="large">[DEV]</span></span> Latest bug fixes list! </p>
+
+                </div>
+
+                <div class="post-body">
+
+                    Posted by
+                    <span class="username">
+                        nekodev
+                    </span>
+
+                    <p>
+                    * Fixed the audio glitch that was reported by several users (@strawberrymilk specifically) <br>
+                    * Fixed the main menu background issue <br>
+                    * Fixed the bug that caused the game to crash after finis... <br>
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="post"
+                 onclick="openPost('majorupdate1')">
+
+                <div class="post-header">
+
+                    <p><span class="highlight"><span class="large">[DEV]</span></span> New MAJOR game update!!!11!!!1 </p>
+
+                </div>
+
+                <div class="post-body">
+
+                    Posted by
+                    <span class="username">
+                        nekodev
+                    </span>
+
+                    <p>
+                     Hello everyone1 For the latest version (available now on the itch.io site), I added 4 new soundtracks, fixed 13 of the CGs, fixed the last few remaining dialogue mistakes, and added new sound effects! It took me a while to get everything just right, especially the illustrations. Hopefully there aren't any bugs left so th...
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==================================================
+             FAQ
+             ================================================== -->
+
+        <section id="faq" class="page">
+
+            <h2>Frequently Asked Questions</h2>
+
+
+            <h3>♡ How do I make an account?</h3>
+
+            <p>
+                Click the Sign Up button above. Make sure to read the rules in #Home before creating an account!
+            </p>
+
+
+            <h3>♡ What is Kawaii Super Sugoi Neko Romance High about?</h3>
+
+            <p>
+                Kawaii Super Sugoi Neko Romance High is a super sugoi visual novel game (made on Ren'Py by yours truly!) where you play as a newly transferred-in high school student, who is also a cat-hybrid! You can choose between the three male love interests; get to know them, go on dates, and collect all the three endings! 
+            </p>
+
+            <h3>♡ Can I choose my pronouns in the game?</h3>
+
+            <p>
+                Yes, you can choose your pronouns in the beginning, and the game will use them throughout the story! You can also choose your character's name, which will be used in the dialogue, but that won't be until mid-Act 1.
+            </p>
+
+
+            <h3>♡ Where can I post my fanart?</h3>
+
+            <p>
+                Unfortunately, I don't have a fanart submission system set up yet. But you can send me your fanart personally over on my email, nekodeveloper4ever@gmail.com! I will try to respond to every single one.
+            </p>
+
+
+            <h3>♡ Is the game finished yet?</h3>
+
+            <p>
+                Yep! The game is fully complete and available to play on the itch.io page. I will continue to update the game with bug fixes and new content, so make sure to check back often!
+            </p>
+
+
+            <h3>♡ Who runs the forum/website?</h3>
+
+            <p>
+                The forum is maintained and moderated by me and me alone, nekodev!
+            </p>
+
+
+        </section>
+
+
+
+        <!-- ==================================================
+             LOGIN
+             ================================================== -->
+
+        <section id="login" class="page">
+
+            <h2>Login</h2>
+
+            <div class="login-box">
+
+                <label>
+                    Username
+                </label>
+
+                <input
+                    type="text"
+                    placeholder="Username"
+                >
+
+
+                <label>
+                    Password
+                </label>
+
+                <input
+                    type="password"
+                    placeholder="Password"
+                >
+
+
+                <button onclick="loginError()">
+                    Log In
+                </button>
+
+
+                <p
+                    id="loginMessage"
+                    class="error-message">
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==================================================
+             SIGN UP
+             ================================================== -->
+
+        <section id="signup" class="page">
+
+            <h2>Sign Up</h2>
+
+            <div class="login-box">
+
+                <label>
+                    Username
+                </label>
+
+                <input
+                    type="text"
+                    placeholder="Choose a username"
+                >
+
+
+                <label>
+                    Email
+                </label>
+
+                <input
+                    type="email"
+                    placeholder="Email address"
+                >
+
+
+                <label>
+                    Password
+                </label>
+
+                <input
+                    type="password"
+                    placeholder="Choose a password"
+                >
+
+
+                <button onclick="signupError()">
+                    Create Account
+                </button>
+
+
+                <p
+                    id="signupMessage"
+                    class="error-message">
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==================================================
+             VIEWER to view full podts
+             ================================================== -->
+
+        <section id="viewer" class="page">
+
+            <div id="viewerContent"></div>
+
+            <button
+                class="back-button"
+                onclick="showPage('discussion')">
+
+                ← Back
+
+            </button>
+
+        </section>
+
+
+
+    </div>
+
+
+
+    <!-- ==================================================
+         FOOTER STINKY ENDING
+         ================================================== -->
+
+    <footer>
+
+        Kawaii Super Sugoi Neko Romance High © 2026
+
+        <br>
+
+        Enjoy your stay! <span class="highlight">♡</span>
+
+    </footer>
+
+
+
+</div>
+
+
+
+<!-- ======================================================
+     JAVASCRIPT GUH
+     ====================================================== -->
+
+<script>
+
+
+    /* ==================================================
+       PAGE SWITCHING
+       ================================================== */
+
+    function showPage(pageID) {
+
+        const pages =
+            document.querySelectorAll(".page");
+
+        pages.forEach(function(page) {
+
+            page.classList.remove("active");
+
+        });
+
+        document
+            .getElementById(pageID)
+            .classList.add("active");
+
+    }
+
+
+
+    /* ==================================================
+       FAKE LOGIN ERROR
+       ================================================== */
+
+    function loginError() {
+
+        document
+            .getElementById("loginMessage")
+            .innerHTML =
+            "Sorry, there's an issue with the servers! I'll fix this later! :P";
+
+    }
+
+
+
+    /* ==================================================
+       FAKE SIGNUP ERROR
+       ================================================== */
+
+    function signupError() {
+
+        document
+            .getElementById("signupMessage")
+            .innerHTML =
+            "Sorry, there's an issue with the servers! I'll fix this later! :P";
+
+    }
+
+
+
+    /* ==================================================
+       FAKE POSTS
+       ================================================== */
+
+    const posts = {
+
+
+        audioglitch: {
+
+            title:
+                "Fix the audio glitch plzzz!!!",
+
+            user:
+                "strawberrymilk",
+
+            date:
+                "October 14, 2026",
+
+            text: `
+
+                <p>
+                    <span style="font-weight: bold;"> @nekodev </span>, the audio glitch is back again!!! Plslslslsslzlzzzz fix this it always happens after finishing one route and sometimes during the date scenes too. Sometimes the music disappears, and sometimes it slows itself down or goes wonky and reversed,,, it's really ruining the experience. Please fix this ASAP!!!
+                </p>
+
+                <p>
+                    also no stress!!!!!!!!!! Take your time, we know you're busy with other stuff too...
+                </p>
+
+                <p>
+                    BUT ALSO LIKEEE FIX IT ASAP!!!
+                </p>
+
+            `
+
+        },
+
+
+        fourthroute: {
+
+            title:
+                "Do you guys think he'll be adding back the fourth route?",
+
+            user:
+                "owogawogato",
+
+            date:
+                "October 12, 2026",
+
+            text: `
+
+                <p>
+                    Idk.. He was really cute (design-wise) and the original concept for his personality was so interesting.. nekodev said he was too lazy to adda 4th route and to write his backstory and all of that, but I think it would be really cool if he added it back in the future. What do you guys think? Should we start a protest? lol
+
+                <p>
+                    But seriously... I haven't seen it being mentioned in the #Updates since the removal announcement, so I guess he's not planning on adding it back anytime soon. But maybe if we all ask nicely, he'll consider it..... (if not, we start a riot)
+                </p>
+            `
+
+        },
+
+
+        coolglitch: {
+
+            title:
+                "HAHAHAHAHA COOL GLITCH I FOUND",
+
+            user:
+                "ivantill4ever",
+
+            date:
+                "October 11, 2026",
+
+            text: `
+
+                <p>
+                    I just found out that if you be mean to Osako but then give him gifts in act 2, his dialogue will get all messed up and confused and he'll act both mad anf happy at the same time. It's so funny and cute HAHAHAAHAHAHAHA I hope nekodev doesn't fix it when he sees this lololololololol
+                </p>
+
+            `
+
+        },
+
+
+        bugfixeslist: {
+
+            title:
+                "[DEV] Latest bug fixes list!",
+
+            user:
+                "nekodev",
+
+            date:
+                "October 15, 2026",
+
+            text: `
+
+                <p>
+                    * Fixed the audio glitch that was reported by several users (<strong>@strawberrymilk</strong> specifically) <br>
+                    * Fixed the main menu background issue <br>
+                    * Fixed the bug that caused the game to crash after finishing a route <br>
+                    * Fixed the bug that caused the game to crash when trying to load a saved game on Act 3 <br>
+                    * Fixed the Osako confused dialogue glitch (yes, I saw your post <strong>@ivantill4ever</strong>, and yes, I fixed it) <br>
+                </p>
+
+                <p>
+                    * <strong>Extra:</strong> Fixed some small issues with the forum!
+                </p>
+
+                <p>
+                    Enjoy the new fixes!
+                </p>
+
+            `
+
+        },
+
+
+        majorupdate1: {
+
+            title:
+                "[DEV] New MAJOR game update!!!11!!!1",
+
+            user:
+                "nekodev",
+
+            date:
+                "October 4, 2026",
+
+            text: `
+
+                <p>
+                    Hello everyone1 For the latest version (available now on the itch.io site), I added 4 new soundtracks, fixed 13 of the CGs, fixed the last few remaining dialogue mistakes, and added new sound effects! It took me a while to get everything just right, especially the illustrations. Hopefully there aren't any bugs left so that you can enjoy the game without any interruptions!
+                </p>
+
+                <p>
+                    Thanks for your patience! Please let me know if you find any bugs or issues, and I'll try to fix them as soon as possible! Enjoy the ne wupdate! <span class="highlight">♡</span>
+                </p>
+
+            `
+
+        }
+
+    };
+
+
+
+    /* ==================================================
+       OPEN POST
+       ================================================== */
+
+    function openPost(id) {
+
+        const post = posts[id];
+
+        document
+            .getElementById("viewerContent")
+            .innerHTML = `
+
+                <div class="full-post">
+
+                    <div class="title">
+
+                        ${post.title}
+
+                    </div>
+
+
+                    <div class="text">
+
+                        <p>
+
+                            <strong>
+                                Posted by:
+                            </strong>
+
+                            <span class="username">
+                                ${post.user}
+                            </span>
+
+                        </p>
+
+
+                        <p>
+
+                            <strong>
+                                Date:
+                            </strong>
+
+                            ${post.date}
+
+                        </p>
+
+
+                        <hr>
+
+
+                        ${post.text}
+
+                    </div>
+
+                </div>
+
+            `;
+
+
+        showPage("viewer");
+
+    }
+
+
+
+</script>
+
+    /* ==================================================
+       REMINDER TO ADD COMMENT FUNCTION AND MORE POSTS LATER RAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHHHH YOU STUPID HOE
+       ================================================== */
+
+</body>
+
+</html>
